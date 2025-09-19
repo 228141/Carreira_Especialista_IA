@@ -1,0 +1,2 @@
+# Carreira_Especialista_IA
+CARREIRA ESPECIALISTA EM IA
